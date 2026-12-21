@@ -23,6 +23,10 @@ latest_posts:
   enabled: true
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
+
+professional_service:
+  Conference Reviewer: [RSS, ICRA]
+  Journal Reviewer: [TRO, RAL]
 ---
 
 Hi there! I am Yuhui Chen, a third-year Ph.D. student in Control Theory and Engineering at the Institute of Automation, Chinese Academy of Sciences ([CASIA](https://www.ia.cas.cn/)), advised by Prof. [Dongbin Zhao](https://people.ucas.ac.cn/~zhaodongbin?language=en) and Prof. [Haoran Li](https://people.ucas.edu.cn/~lihaoran2023).

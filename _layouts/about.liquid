@@ -77,6 +77,18 @@ layout: default
       </div>
     {% endif %}
 
+    {% if page.professional_service %}
+      <h2 id="professional-service">Professional Service</h2>
+      <div class="row">
+        {% for role in page.professional_service %}
+          <div class="col-sm-6">
+            <h3 class="h5">{{ role[0] | escape }}</h3>
+            <p>{{ role[1] | join: ', ' | escape }}</p>
+          </div>
+        {% endfor %}
+      </div>
+    {% endif %}
+
     {% if site.newsletter and site.newsletter.enabled and site.footer_fixed %}
       {% include newsletter.liquid center=true %}
     {% endif %}

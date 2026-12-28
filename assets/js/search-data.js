@@ -133,6 +133,9 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-on-efficient-and-stable-generative-policy-learning-poco-was-accepted-to-ieee-transactions-on-robotics-t-ro",
           title: 'Our paper on efficient and stable generative policy learning (POCO) was accepted to...',
           description: "",
+          section: "News",},{id: "news-our-paper-about-online-reinforcement-learning-for-contact-rich-manipulation-constrained-chunking-was-accepted-for-publication-in-ieee-ra-l",
+          title: 'Our paper about online reinforcement learning for contact-rich manipulation (Constrained Chunking) was accepted...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',

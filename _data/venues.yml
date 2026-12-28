@@ -22,6 +22,10 @@
   url: https://2026.ieee-icra.org/
   color: "#2f5fb8"
 
+"IEEE RA-L":
+  url: https://www.ieee-ras.org/publications/ra-l/
+  color: "#2f5fb8"
+
 "IEEE TSMC":
   url: https://www.ieeesmc.org/publications/transactions-on-smc-systems/
   color: "#2f5fb8"

@@ -1,12 +1,12 @@
 metadata:
-  last_updated: '2026-12-21'
+  last_updated: '2026-12-28'
 papers:
   dtqKvlEAAAAJ:2P1L_qKh6hAC:
-    citations: 5
+    citations: 6
     title: 'Beyond policy patches: Distilling RL specialists into vision-language-action policies'
     year: '2026'
   dtqKvlEAAAAJ:35N4QoGY0k4C:
-    citations: 0
+    citations: 1
     title: Posterior Optimization with Clipped Objective for Bridging Efficiency and Stability in Generative Policy Learning
     year: '2026'
   dtqKvlEAAAAJ:70eg2SAEIzsC:
@@ -18,21 +18,25 @@ papers:
     title: 'CLAR: Learning 3D Representations for Robotic Manipulation by Fusing Masked Reconstruction with Multi-Level Contrastive Alignment'
     year: '2025'
   dtqKvlEAAAAJ:J_g5lzvAfSwC:
-    citations: 32
+    citations: 33
     title: Survey of Vision-Language-Action Models for Embodied Manipulation
     year: '2025'
   dtqKvlEAAAAJ:O3NaXMp0MMsC:
-    citations: 38
+    citations: 37
     title: 'QDepth-VLA: Quantized Depth Prediction as Auxiliary Supervision for Vision-Language-Action Models'
     year: '2025'
   dtqKvlEAAAAJ:RYcK_YlVTxYC:
-    citations: 15
+    citations: 16
     title: 'Towards Long-Lived Robots: Continual Learning VLA Models via Reinforcement Fine-Tuning'
     year: '2026'
   dtqKvlEAAAAJ:UebtZRa9Y70C:
-    citations: 265
+    citations: 274
     title: 'ConRFT: A Reinforced Fine-tuning Method for VLA Models via Consistency Policy'
     year: '2025'
+  dtqKvlEAAAAJ:XiSMed-E-HIC:
+    citations: 0
+    title: 'Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation Via Inference-Time Refinement'
+    year: '2026'
   dtqKvlEAAAAJ:YFjsv_pBGBYC:
     citations: 17
     title: 'TeViR: Text-to-Video Reward with Diffusion Models for Efficient Reinforcement Learning'
@@ -42,7 +46,7 @@ papers:
     title: Dual-Granularity Contrastive Reward via Generated Episodic Guidance for Efficient Embodied RL
     year: '2026'
   dtqKvlEAAAAJ:ldfaerwXgEUC:
-    citations: 80
+    citations: 86
     title: 'WoVR: World models as reliable simulators for post-training VLA policies with RL'
     year: '2026'
   dtqKvlEAAAAJ:u-x6o8ySG0sC:

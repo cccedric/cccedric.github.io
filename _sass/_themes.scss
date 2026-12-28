@@ -14,6 +14,9 @@
   --global-text-color: #1d1d1f;
   --global-text-color-light: #6e6e73;
   --global-theme-color: #0071e3;
+  --venue-conference: #2f5fb8;
+  --venue-journal: #006b57;
+  --venue-review: #6946bb;
   --global-hover-color: #0077ed;
   --global-hover-text-color: #{v.$white-color};
   --global-footer-bg-color: #f5f5f7;
@@ -101,6 +104,9 @@ html[data-theme="dark"] {
   --global-text-color: #f5f5f7;
   --global-text-color-light: #a1a1a6;
   --global-theme-color: #a970ff;
+  --venue-conference: #91baff;
+  --venue-journal: #65d9b5;
+  --venue-review: #c4a5ff;
   --global-hover-color: #be8cff;
   --global-hover-text-color: #{v.$white-color};
   --global-footer-bg-color: #101114;

@@ -1,47 +1,47 @@
 "Under Review":
   url:
-  color: "#7c63d9"
+  color: var(--venue-review)
 
 "AAMAS 2024 Oral":
   url: https://www.aamas2024-conference.auckland.ac.nz/
-  color: "#2f5fb8"
+  color: var(--venue-conference)
 
 "AAMAS 2026":
   url: https://cyprusconferences.org/aamas2026/
-  color: "#2f5fb8"
+  color: var(--venue-conference)
 
 "Acta Automatica Sinica (自动化学报)":
   url: https://www.aas.net.cn/
-  color: "#2f5fb8"
+  color: var(--venue-journal)
 
 "CoRL 2026":
   url: https://www.corl.org/
-  color: "#2f5fb8"
+  color: var(--venue-conference)
 
 "ICRA 2026":
   url: https://2026.ieee-icra.org/
-  color: "#2f5fb8"
+  color: var(--venue-conference)
 
 "IEEE RA-L":
   url: https://www.ieee-ras.org/publications/ra-l/
-  color: "#2f5fb8"
+  color: var(--venue-journal)
 
 "IEEE TSMC":
   url: https://www.ieeesmc.org/publications/transactions-on-smc-systems/
-  color: "#2f5fb8"
+  color: var(--venue-journal)
 
 "IEEE TRO":
   url: https://www.ieee.org/publications_standards/publications/tro/tro_home.html
-  color: "#2f5fb8"
+  color: var(--venue-journal)
 
 "NeurIPS 2024":
   url: https://neurips.cc/Conferences/2024/
-  color: "#2f5fb8"
+  color: var(--venue-conference)
 
 "RSS 2025":
   url: https://roboticsconference.org/2025/
-  color: "#2f5fb8"
+  color: var(--venue-conference)
 
 "RSS 2026":
   url: https://roboticsconference.org/
-  color: "#2f5fb8"
+  color: var(--venue-conference)
